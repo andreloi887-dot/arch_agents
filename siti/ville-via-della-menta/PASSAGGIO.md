@@ -47,9 +47,16 @@ Stato al 2026-12-06, per riprendere il lavoro in una nuova chat. Dettagli tecnic
 7. Testi di `index.html` da confermare (frasi sulla zona e sui collegamenti scritte da Claude, non verificate).
 8. Didascalie dei percorsi da riposizionare sui fotogrammi veri; poi `bozza: false`.
 
+## Lavorare in locale sul PC (Windows)
+- Anteprima: doppio clic su `index.html` basta; con `python -m http.server 8000` dalla cartella si prova come online.
+- `prepara_percorso.sh` è uno script bash: su Windows si lancia da Git Bash, con FFmpeg nel PATH
+  (`winget install Gyan.FFmpeg`). Unreal, Edificius e i render stanno sul PC: le sequenze vanno copiate o
+  indicate con il loro percorso.
+- Fotogrammi e render pesano: prima di metterli in git va deciso se versionarli o tenerli fuori (`.gitignore`).
+
 ## Da sapere
 - Non verificato: il passaggio dalla pagina principale a `villa.html` dentro l'anteprima pubblicata su claude.ai
   (in locale funziona).
-- Instagram non è raggiungibile dalle sessioni cloud: i riferimenti video vanno passati come registrazione dello schermo.
+- Instagram non era raggiungibile dalla sessione cloud; in locale potrebbe esserlo, altrimenti si passa una registrazione dello schermo.
 - Il sito sta in questo repository di strumenti; quando va online conviene un repository suo.
 - Peso atteso: 10–20 MB per percorso su desktop, circa la metà su telefono; ogni pagina carica solo il proprio.
